@@ -19,3 +19,11 @@ operacion = input("Ingresa la operación (+, -, *, /): ")
 
 resultado = calculadora(num1, num2, operacion)
 print("Resultado:", resultado)
+
+def potencia(base, exponente):
+    '''Retorna base elevado al exponente'''
+    return base ** exponente
+
+def raiz_cuadrada(numero):
+    '''Retorna la raíz cuadrada de un número'''
+    return numero ** 0.5
